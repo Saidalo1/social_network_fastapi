@@ -1,0 +1,20 @@
+[tool.ruff]
+# Target Python version
+target-version = "py311"
+
+# Enable Pyflakes (F) and Codefruit (E, W) by default
+select = ["E", "F", "W", "I"]
+
+# Ignore line length violations (since we have 120 char limit or similar)
+ignore = ["E501"]
+
+# File exclusions
+exclude = [
+    ".git",
+    ".venv",
+    "__pycache__",
+    "migrations",
+]
+
+[tool.ruff.isort]
+known-first-party = ["app"]
